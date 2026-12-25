@@ -1,0 +1,4 @@
+dist/
+*.o
+klogsrv-ps5.elf
+klogsrv-ps4.elf

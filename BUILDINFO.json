@@ -1,0 +1,19 @@
+{
+  "release": "v0.9-fw14.42",
+  "date": "2026-12-25",
+  "upstream": "ps5-payload-dev/klogsrv",
+  "upstream_commit": "c1b64bd3d3b069a09b1a173a82858cba97a5656f",
+  "sdk": "ps5-payload-dev/sdk",
+  "sdk_commit": "dfcd88c5b30c6afd60a8ee771e46fef23e6a6aa0",
+  "compiler": "clang version 23.1.7",
+  "binary": "klogsrv-ps5-fw1442.elf",
+  "sha256": "146eaf238341039994487a861ac6078a30321cf71a2ac6c8e936982608198d68",
+  "tested_firmware": "14.42",
+  "tested_entry": "El Niño, Payload Manager 0.6.6",
+  "verification": [
+    "Payload Manager installation read back and matched binary bytes",
+    "Saved Payload Manager entry launched successfully",
+    "Three independent TCP connections each received kernel logs",
+    "One klogsrv process remained running"
+  ]
+}
